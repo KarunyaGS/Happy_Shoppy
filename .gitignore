@@ -1,0 +1,41 @@
+# Python Virtual Environments
+venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+
+# Node modules
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Database
+*.sqlite3
+db.sqlite3
+
+# Logs
+*.log
+
+# VS Code workspace files
+*.code-workspace
+
+# Local utility scripts (optional - remove if you want to commit them)
+rebuild_elasticsearch.sh
+test_fuzzy_search.py
